@@ -4,6 +4,9 @@ Dark #22313f (text)
 Accent hsl(37, 91%, 55%) (orange)
 Light #f4f6f9 (page background)
 */
+*{
+box-sizing: border-box; 
+}
 html {
 font-size: 16px;
 }
@@ -15,6 +18,7 @@ font-family:"Roboto", Arial, sans-serif;
 color: #22313f; 
 font-size: 1rem;
 line-height: 1.5;
+margin: 0;
 }
 h1, h2, h3 {
 line-height: 1.2;
@@ -164,4 +168,18 @@ a[download]::before {
 
 main a[href$=".html"]::after {
   content: " →";
+}
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+header {
+text-align: center;
+padding: 2rem 1rem;
+}
+footer {
+text-align: center;
+padding: 1.5rem 1rem;
+margin-top: 3rem;
 }
