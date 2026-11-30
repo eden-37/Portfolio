@@ -16,6 +16,10 @@ color: #22313f;
 font-size: 1rem;
 line-height: 1.5;
 }
+h1, h2, h3 {
+line-height: 1.2;
+font-weight: 600;
+}
 h1 {
 color: #1f5fa8; 
  font-size: 6vw; 
@@ -48,4 +52,24 @@ font-style: italic;
 }
 code, pre {
 font-family:'Courier' , monospace;
+}
+.tagline {
+text-align: center;
+font-size: 1.2rem;
+color: #5a6b7d;
+letter-spacing: 1px;
+}
+.btn {
+background-color: #1f5fa8;
+color: white;
+font-family: inherit; 
+font-size: 1rem;
+border: none;
+cursor: pointer;
+}
+.btn-secondary {
+background-color: #5a6b7d;
+}
+.card {
+background-color: white;
 }
