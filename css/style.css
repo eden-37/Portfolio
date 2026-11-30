@@ -103,13 +103,37 @@ font-family: inherit;
 font-size: 1rem;
 border: none;
 cursor: pointer;
+padding: 0.6rem 1.2rem;
+margin: 0.5rem 0.25rem 0 0;
 }
 .btn-secondary {
 background-color: #5a6b7d;
 }
+section,
+aside {
+margin: 2rem 0;
+padding: 1.5rem;
+}
+aside {
+border-left: 6px solid hsl(37, 91%, 55%);
+}
+
 .card {
 background-color: white;
 transition: background-color 0.3s ease;
+padding: 1rem 1.5rem;
+margin: 1rem 0;
+border: 1px solid #d5dde8;
+}
+.card img,
+video {
+display: block;
+max-width: 100%;
+height: auto; 
+}
+iframe {
+display: block;
+max-width: 100%;
 }
 #contact {
 background-color: #e8eef6;
@@ -134,6 +158,19 @@ font-size: 1.1rem;
 
 legend ~ label {
 font-weight: 600;
+}
+fieldset {
+margin: 0 0 1rem;
+padding: 1rem;
+border: 2px solid #d5dde8;
+}
+input[type=&quot;text&quot;],
+input[type=&quot;email&quot;],
+input[type=&quot;number&quot;],
+input[type=&quot;date&quot;],
+select,
+textarea {
+padding: 0.4rem;
 }
 input[type="text"],
 input[type="email"],
