@@ -124,6 +124,7 @@ transition: background-color 0.3s ease;
 padding: 1rem 1.5rem;
 margin: 1rem 0;
 border: 1px solid #d5dde8;
+  border-left: 4px solid hsl(37, 91%, 55%);
 }
 .card img,
 video {
@@ -164,10 +165,10 @@ margin: 0 0 1rem;
 padding: 1rem;
 border: 2px solid #d5dde8;
 }
-input[type=&quot;text&quot;],
-input[type=&quot;email&quot;],
-input[type=&quot;number&quot;],
-input[type=&quot;date&quot;],
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
 select,
 textarea {
 padding: 0.4rem;
@@ -238,4 +239,23 @@ a[download]::before {
 
 main a[href$=".html"]::after {
   content: " →";
+}
+table {
+border-collapse: collapse; 
+margin: 1rem 0;
+background-color: white;
+}
+th,
+td {
+border: 1px solid #c5d0de;
+padding: 0.5rem 0.75rem;
+}
+caption {
+
+font-weight: 600;
+padding: 0.5rem;
+}
+
+ul ul {
+list-style-type: square; 
 }
