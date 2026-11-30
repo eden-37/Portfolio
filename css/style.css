@@ -4,23 +4,28 @@ Dark #22313f (text)
 Accent hsl(37, 91%, 55%) (orange)
 Light #f4f6f9 (page background)
 */
+html {
+font-size: 16px;
+}
+
+
 body {
 background-color: #f4f6f9;
 font-family: Arial, sans-serif;
-}
-body {
-background-color: #f4f6f9;
 color: #22313f; 
 }
 h1 {
 color: #1f5fa8; 
+ font-size: 2.5rem; 
 }
 h2 {
 color: rgb(31, 95, 168); 
+font-size: 1.8rem;
 }
 h3 {
-    color: hsl(212, 69%, 39%); /* the same blue in HSL */
+    color: hsl(212, 69%, 39%);
+    font-size: 1.2rem;
 }
 mark {
-background-color: rgba(245, 166, 35, 0.35); /* see-through orange */
+background-color: rgba(245, 166, 35, 0.35);
 }
