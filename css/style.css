@@ -28,6 +28,11 @@ padding: 0 1rem;
 header {
 text-align: center;
 padding: 2rem 1rem;
+background-image: url("../images/pattern.png"),
+linear-gradient(135deg, #1f5fa8, #0b2d55);
+color: white;
+
+
 }
 footer {
 text-align: center;
