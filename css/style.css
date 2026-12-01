@@ -67,6 +67,10 @@ background-color: rgba(255, 255, 255, 0.15);
 header .btn {
 background-color: hsl(37, 91%, 55%);
 color: #22313f;
+ background-image: none;
+}
+header .btn:hover {
+  background-color: hsl(37, 91%, 45%);
 }
 nav a {
 display: inline-block;
@@ -123,6 +127,7 @@ letter-spacing: 1px;
 }
 .btn {
 background-color: #1f5fa8;
+background-image: linear-gradient(#1f5fa8, #174a84);
 color: white;
 font-family: inherit; 
 font-size: 1rem;
@@ -161,6 +166,12 @@ height: auto;
 iframe {
 display: block;
 max-width: 100%;
+}
+.card img {
+opacity: 0.85;
+}
+.card:hover img {
+opacity: 1;
 }
 #contact {
 background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
