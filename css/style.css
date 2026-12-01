@@ -160,11 +160,14 @@ display: block;
 max-width: 100%;
 }
 #contact {
-background-color: #e8eef6;
+background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
+0.88)),
+url("../images/contact-bg.jpg");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
 }
-#contact {
-background-color: #e8eef6;
-}
+
 nav a {
 font-weight: 600;
 text-transform: uppercase;
