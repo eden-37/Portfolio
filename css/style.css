@@ -302,3 +302,11 @@ list-style-type: square;
 dialog::backdrop {
 background-color: rgba(11, 45, 85, 0.6); 
 }
+.screenshot
+{
+  float : left;
+  width:45%;
+  margin:0 1.5rem 1rem 0;
+
+
+}
