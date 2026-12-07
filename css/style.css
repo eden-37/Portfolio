@@ -309,9 +309,25 @@ background-color: rgba(11, 45, 85, 0.6);
 }
 .screenshot
 {
-  float : left;
-  width:45%;
-  margin:0 1.5rem 1rem 0;
+    float: left;
+    width: 200px;
+    max-width: 40%;
+    height: auto;
+    margin-right: 15px;
+    margin-bottom: 10px;
 
 
 }
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
+}
+
+.clear-float {
+    clear: both;
+}
+
+
+
