@@ -190,6 +190,7 @@ font-size: 0.9rem;
 
 .card > p {
 color: #5a6b7d;
+overflow: auto;
 
 }
 
@@ -272,6 +273,10 @@ background-color: #eef2f7;
 .card:hover {
   background-color: #e8eef6;
 
+}
+.card h3,
+.card details {
+clear: both; 
 }
 a[download]::before {
   content: "⬇️ ";
