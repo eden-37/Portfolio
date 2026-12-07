@@ -20,6 +20,8 @@ font-size: 1rem;
 line-height: 1.5;
 margin: 0;
 }
+
+
 main {
 max-width: 900px;
 margin: 0 auto;
@@ -34,6 +36,7 @@ color: white;
 
 
 }
+
 footer {
 text-align: center;
 padding: 1.5rem 1rem;
@@ -56,12 +59,12 @@ color: white;
 header .tagline {
 color: rgba(255, 255, 255, 0.85); 
 }
-header nav a:link,
-header nav a:visited {
+nav a:link,
+ nav a:visited {
 color: white; 
 border-color: rgba(255, 255, 255, 0.6);
 }
-header nav a:hover {
+ nav a:hover {
 background-color: rgba(255, 255, 255, 0.15);
 }
 header .btn {
@@ -72,6 +75,7 @@ color: #22313f;
 header .btn:hover {
   background-color: hsl(37, 91%, 45%);
 }
+
 nav a {
 display: inline-block;
 padding: 0.5rem 1rem;
@@ -329,5 +333,11 @@ overflow: auto;
     clear: both;
 }
 
-
+nav {
+position: sticky;
+top: 0;
+background-color: #0b2d55;
+text-align: center;
+padding: 0.5rem;
+}
 
