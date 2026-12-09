@@ -160,6 +160,17 @@ padding: 1rem 1.5rem;
 margin: 1rem 0;
 border: 1px solid #d5dde8;
   border-left: 4px solid hsl(37, 91%, 55%);
+  position: relative;
+}
+.badge {
+position: absolute;
+top: 0.75rem;
+right: 0.75rem;
+background-color: hsl(37, 91%, 55%);
+color: #22313f;
+font-size: 0.75rem;
+padding: 0.2rem 0.6rem;
+border-radius: 1rem;
 }
 .card img,
 video {
@@ -349,4 +360,5 @@ color: #22313f;
 padding: 0.5rem 1rem;
 font-weight: 600;
 }
+
 
