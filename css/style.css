@@ -52,6 +52,7 @@ padding: 1.5rem 1rem;
 margin-top: 3rem;
 background-color: #22313f;
 color: rgba(255, 255, 255, 0.8);
+flex-direction: column;
 }
 footer p {
 margin: 0.25rem 0;
@@ -98,9 +99,10 @@ header .btn:hover {
 
 nav a {
 display: inline-block;
-padding: 0.5rem 1rem;
+padding: 0.3rem 0.6rem;
 margin: 0.25rem;
 border: 2px solid var(--primary);
+font-size: 0.8rem;
 }
 label[for^="lvl"] {
 display: inline-block;
@@ -166,7 +168,7 @@ background-color: #5a6b7d;
 section,
 aside {
 margin: 2rem 0;
-padding: 1.5rem;
+padding: 1rem;
 }
 aside {
 border-left: 6px solid var(--accent);
@@ -352,13 +354,13 @@ background-color: rgba(11, 45, 85, 0.6);
 }
 .screenshot
 {
-    float: left;
-    width: 200px;
+   float: none;
+width: 100%;
     max-width: 40%;
     height: auto;
     margin-right: 15px;
     margin-bottom: 10px;
-
+margin: 0 0 1rem;
 
 }
 pre {
@@ -439,7 +441,7 @@ margin: 0; /* the gap does the spacing now */
 }
 .skills-grid {
 display: grid;
-grid-template-columns: 1fr 1fr;
+grid-template-columns: 1fr ;
 column-gap: 2rem;
 row-gap: 1rem;
 }
@@ -480,4 +482,30 @@ max-width: 100%;
 }
 .table-wrap {
 overflow-x: auto; 
+}
+@media (max-width: 900px) {
+.project-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+header {
+flex-direction: column;
+}
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+text-align: center;
+}
+h1 {
+font-size: 2rem;
+}
+.project-grid,
+.skills-grid {
+grid-template-columns: 1fr;
+}
+
+
+
+
 }
