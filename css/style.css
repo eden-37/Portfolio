@@ -103,6 +103,7 @@ padding: 0.3rem 0.6rem;
 margin: 0.25rem;
 border: 2px solid var(--primary);
 font-size: 0.8rem;
+transition: background-color 0.3s ease;
 }
 label[for^="lvl"] {
 display: inline-block;
@@ -185,6 +186,7 @@ border: 1px solid var(--border);
   border-left: 4px solid var(--accent);
   position: relative;
   --radius: 0.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .badge {
 position: absolute;
@@ -201,6 +203,7 @@ video {
 display: block;
 max-width: 100%;
 height: auto; 
+transition: opacity 0.3s ease;
 }
 iframe {
 display: block;
@@ -507,6 +510,12 @@ text-align: center;
 --border: #2c3a4d;
 --overlay: rgba(15, 23, 34, 0.9);
 --glow: #3a2e17;
+}
+@media (hover: hover) {
+.card:hover {
+transform: translateY(-6px);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* x y blur colour */
+}
 }
 mark {
 color: var(--text);
