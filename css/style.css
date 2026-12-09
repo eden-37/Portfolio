@@ -535,6 +535,12 @@ transform: translateY(-6px);
 box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* x y blur colour */
 }
 }
+@media (prefers-reduced-motion: reduce) {
+* {
+animation: none !important;
+transition: none !important;
+}
+}
 mark {
 color: var(--text);
 }
@@ -552,4 +558,21 @@ grid-template-columns: 1fr;
     nav a {
         min-height: 44px;
     }
+}
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+a.back-to-top {
+    animation: bounce 1s ease-in-out infinite alternate;
 }
